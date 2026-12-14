@@ -9,6 +9,11 @@ Clasificación binaria supervisada sobre el conjunto Pima Indians Diabetes, con 
 ¿En qué medida las variables clínicas y demográficas permiten clasificar correctamente los resultados positivos y negativos de diabetes mediante técnicas de aprendizaje supervisado?
 
 ## Estructura
+Este proyecto utiliza archivos .gitkeep en las carpetas vacías para que Git pueda incluirlas en el repositorio.
+
+Git no realiza seguimiento de directorios vacíos de forma nativa. Por esta razón, se agrega un archivo .gitkeep como marcador de posición para mantener la estructura de carpetas necesaria para el proyecto.
+
+Los archivos .gitkeep no tienen ninguna funcionalidad dentro de la aplicación y pueden permanecer vacíos. Su único propósito es conservar la organización del proyecto dentro del control de versiones.
 - `F1/`: notebook, informe y bitácora de decisiones.
 - `F2/`, `F3/`, `F4/`: fases siguientes.
 - `data/raw/`: datos locales (no versionados).
